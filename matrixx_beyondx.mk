@@ -30,6 +30,7 @@ TARGET_CUSTOM_UDFPS := true
 $(call inherit-product, device/samsung/beyondx/device.mk)
 
 ## Boot Animation
+TARGET_BOOT_ANIMATION_RES := 1440
 TARGET_BOOTANIMATION_HALF_RES := true
 TARGET_SCREEN_HEIGHT := 3040
 TARGET_SCREEN_WIDTH := 1440
